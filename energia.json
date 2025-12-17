@@ -1,0 +1,124 @@
+[
+  {
+    "id_problema": "E001",
+    "argomento": "Energia e lavoro",
+    "livello": "Base",
+    "testo": "Un bambino gioca su uno scivolo in un parco acquatico. Sulla superficie dello scivolo scorre dell'acqua per annullare l'attrito. Se lo scivolo è lungo 20 metri ed esso forma un angolo di 30° con l'orizzontale, con che velocità entra in acqua il bambino ammettendo che parta da fermo?",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["caduta libera", "energia potenziale gravitazionale", "velocità di arrivo", "senza attrito", "partenza da fermo", " piano inclinato"]
+  },
+  {
+    "id_problema": "E002",
+    "argomento": "Energia e lavoro",
+    "livello": "Medio",
+    "testo": "Un bambino gioca su uno scivolo in un parco acquatico. Sulla superficie dello scivolo scorre dell'acqua per annullare l'attrito. Se lo scivolo è lungo 20 metri ed esso forma un angolo di 30° con l'orizzontale, con che velocità entra in acqua il bambino ammettendo che parta con una velocità di 3m/s?",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["caduta libera", "energia potenziale gravitazionale", "velocità di arrivo", "senza attrito", "velocità iniziale", " piano inclinato"]
+  },
+  {
+    "id_problema": "E003",
+    "argomento": "Energia e lavoro",
+    "livello": "Medio",
+    "testo": "Un bambino gioca su uno scivolo in un parco acquatico. Sulla superficie dello scivolo scorre dell'acqua per ridurre l'attrito. Se lo scivolo è lungo 20 metri ed esso forma un angolo di 30° con l'orizzontale, con che velocità entra in acqua il bambino ammettendo che parta da fermo? Si supponga che la massa del bambino sia 50kg e che il coefficiente di attrito sia 0.2.",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["caduta libera", "energia potenziale gravitazionale", "velocità di arrivo", "con attrito", "partenza da fermo", " piano inclinato"]
+  },
+  {
+    "id_problema": "E004",
+    "argomento": "Energia e lavoro",
+    "livello": "Base",
+    "testo": "Un sasso cade da un altezza di 40 metri. Trascurando l'attrito dell'aria, con che velocità tocca terra?",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["caduta libera", "energia potenziale gravitazionale", "velocità di arrivo", "senza attrito", "partenza da fermo"]
+  },
+  {
+    "id_problema": "E005",
+    "argomento": "Energia e lavoro",
+    "livello": "Medio",
+    "testo": "Un sasso viene lanciato da un balcone che si trova ad un altezza di 40 metri. La velocità di lancio ha modulo 10m/s e forma un angolo di 60° con l'orizzontale, diretta verso l'alto.  Trascurando l'attrito dell'aria, con che velocità il sasso tocca terra?",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["caduta libera", "energia potenziale gravitazionale", "velocità di arrivo", "senza attrito", "moto parabolico", "velocità iniziale"]
+  },
+  {
+    "id_problema": "E006",
+    "argomento": "Energia e lavoro",
+    "livello": "Base",
+    "testo": "Una molla compressa di 20cm e costante elastica 100N/m viene utilizzata per lanciare un sasso orizzontalmente. La massa del sasso è 200g. Calcolare la velocità di uscita del sasso.",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["energia elastica", "energia energia cinetica", "velocità di lancio"]
+  },
+  {
+    "id_problema": "E007",
+    "argomento": "Energia e lavoro",
+    "livello": "Base",
+    "testo": "Una molla compressa di 20cm e costante elastica 100N/m viene utilizzata per lanciare una pallina su un piano inclinato di 30° verso l'alto. La superficie del piano è completamente liscia in modo che non ci sia attrito. Calcolare la distanza percorsa sul piano.",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["energia elastica", "energia energia cinetica", "velocità di lancio", "piano inclinato", "senza attrito"]
+  },
+  {
+    "id_problema": "E008",
+    "argomento": "Energia e lavoro",
+    "livello": "Medio",
+    "testo": "Una molla compressa di 20cm e costante elastica 100N/m viene utilizzata per lanciare una pallina su un piano inclinato di 30° verso l'alto. La superficie esercita attrito sulla pallina attraverso un coefficiente di 0.2. Calcolare la distanza percorsa sul piano.",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["energia elastica", "energia energia cinetica", "velocità di lancio", "piano inclinato", "con attrito"]
+  },
+  {
+    "id_problema": "E009",
+    "argomento": "Energia e lavoro",
+    "livello": "Base",
+    "testo": "Un arma da softair ha potenza di fuoco di 2J. Se i pallini hanno massa 30g, calcolare la velocità con cui vengono sparati",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["energia cinetica", "velocità di lancio"]
+  },
+  {
+    "id_problema": "E009",
+    "argomento": "Energia e lavoro",
+    "livello": "Difficile",
+    "testo": "Una pallina di massa 50g rotola giù da un piano inclinato lungo 20m con angolo di 20° rispetto all'orizzontale. Il coefficiente di attrito è 0.15. Alla fine del piano inizia un tratto orizzontale senza attrito su cui si trova una molla. Nel momento in cui la pallina va a sbattere su di essa, questa si comprime di 3cm. Calcolare la costante elastica della molla. ",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["energia cinetica", "velocità di lancio", "piano inclinato", "energia elastica", "con attrito", "costante elastica"]
+  },
+  {
+    "id_problema": "E010",
+    "argomento": "Energia e lavoro",
+    "livello": "Medio",
+    "testo": "Una pallina di massa 50g viaggia senza attrito su un piano quando incontra una zona lunga 20 cm ruvida su cui vi è dell'attrito. La velocità della pallina decresce del 20% rispetto alla velocità iniziale che era di 10m/s. Calcolare il coefficiente di attrito tra la pallina e la superficie in quei 20cm.",
+    "soluzione": {
+      "risultato": 30,
+      "unita": "m/s"
+    },
+    "tags": ["energia cinetica", "Lavoro delle forze d'atttrito", "rallentamento", "percentuale"]
+  }
+
+]
